@@ -10,7 +10,10 @@ export default {
 }
 </script>
 <style>
-#app, html, body {
+#app,html, body  {
   margin: 0;
 }
+
+
+
 </style>

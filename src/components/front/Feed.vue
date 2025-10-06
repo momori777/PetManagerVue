@@ -1,6 +1,6 @@
 <template>
   <div style="margin: 10px 0">
-    <el-table :data="tableData" stripe style="border-radius: 10px">
+    <el-table :data="tableData" stripe style="border-radius: 10px" :header-cell-style="{ backgroundColor: '#f5f5f5', color: '#333' }">
       <el-table-column label="环境照片1"><template slot-scope="scope"><el-image style="width: 100px; height: 100px" :src="$store.state.baseApi+scope.row.img" :preview-src-list="[$store.state.baseApi + scope.row.img]"></el-image></template></el-table-column>
       <el-table-column label="环境照片2"><template slot-scope="scope"><el-image style="width: 100px; height: 100px" :src="$store.state.baseApi+scope.row.img2" :preview-src-list="[$store.state.baseApi + scope.row.img2]"></el-image></template></el-table-column>
       <el-table-column label="环境照片3"><template slot-scope="scope"><el-image style="width: 100px; height: 100px" :src="$store.state.baseApi+scope.row.img3" :preview-src-list="[$store.state.baseApi + scope.row.img3]"></el-image></template></el-table-column>

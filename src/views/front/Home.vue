@@ -14,12 +14,16 @@
     </div>
 
 
+        <div style="margin: 10px 0">
+    <div class="wander" style="margin: 10px 0"> 流浪宠物搜索       
+         <!-- <el-input size="large"  placeholder="请输入名称" suffix-icon="iconfont icon-r-find" v-model="name" ></el-input>-->
 
-    <div style="margin: 10px 0">
-      <article-kp></article-kp>
+     <el-input size="large"  style="{width: 400px,padding: 0px 15px 2px 30px} " placeholder="请输入名称" suffix-icon="iconfont icon-r-find" v-model="name"></el-input> 
+      <el-button  type="primary" @click="load()" style="margin: 0.5cm 0 0.1cm 0;"> 搜 索</el-button>
     </div>
-    <div style="margin: 10px 0">
-      <div class="wander"> 流浪宠物列表</div>
+
+
+
       <el-card v-for="item in tableData" :key="item.id" style="margin: 10px 0">
         <div style="display: flex">
           <div style="width: 140px" @click="$router.push('/front/homeDetail?id=' + item.id)"> <img

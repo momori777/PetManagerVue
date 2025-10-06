@@ -8,6 +8,7 @@ import './assets/gloable.css'
 import request from "@/utils/request";
 import mavonEditor from 'mavon-editor'
 import 'mavon-editor/dist/css/index.css'
+import './views/front/shibie.vue'
 // use
 Vue.use(mavonEditor)
 

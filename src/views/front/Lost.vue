@@ -2,7 +2,7 @@
   <div style="min-height: calc(100vh - 60px); margin: 10px 0">
 
     <div class="lost"> 丢失宠物查看</div><br>
-    <el-table :data="tableData" stripe  style="border-radius: 10px"   @selection-change="handleSelectionChange">
+    <el-table :data="tableData" stripe  style="border-radius: 10px"   @selection-change="handleSelectionChange" :header-cell-style="{ backgroundColor: '#f5f5f5', color: '#333' }">
       <el-table-column prop="nickname" label="走失宠物名字"></el-table-column>
       <el-table-column prop="type" label="种类"></el-table-column>
       <el-table-column prop="sex" label="性别"></el-table-column>

@@ -16,6 +16,7 @@
           <el-menu-item index="/front/salvation">宠物救助</el-menu-item>
           <el-menu-item index="/front/lost">丢失宠物查看</el-menu-item>
           <el-menu-item index="/front/article">宠物论坛</el-menu-item>
+          <el-menu-item index="/front/shibie">图片识别</el-menu-item>
         </el-menu>
       </div>
       <div style="width: 160px">

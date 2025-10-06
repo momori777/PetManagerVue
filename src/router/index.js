@@ -67,6 +67,11 @@ const routes = [
         name: 'ArticleKp',
         component: () => import('../views/ArticleKp.vue')
       },
+      {
+        path: 'shibie',
+        name: 'Shibie',
+        component: () => import('../views/front/shibie.vue')
+      },
     ]
   }
 ]

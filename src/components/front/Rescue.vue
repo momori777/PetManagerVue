@@ -1,14 +1,16 @@
 <template>
   <div style="margin: 10px 0">
-    <el-table :data="tableData" stripe  style="border-radius: 10px">
+
+    <el-table :data="tableData" stripe  style="border-radius: 10px" :header-cell-style="{ backgroundColor: '#f5f5f5', color: '#333' }">
       <el-table-column label="图片"><template slot-scope="scope"><el-image style="width: 100px; height: 100px" :src="$store.state.baseApi+scope.row.img" :preview-src-list="[$store.state.baseApi + scope.row.img]"></el-image></template></el-table-column>
       <el-table-column prop="name" label="名称"></el-table-column>
       <el-table-column prop="addres" label="地址"></el-table-column>
       <el-table-column prop="person" label="联系人"></el-table-column>
-      <el-table-column prop="phone" label="联系方式"></el-table-column>
+      <el-table-column prop="phone" label="联系方式" ></el-table-column>
       <el-table-column prop="information" label="相关描述"></el-table-column>
 
     </el-table>
+    
     <div  style="padding: 10px; margin: 10px 0; background-color: #fff; border-radius: 10px">
       <el-pagination
           @size-change="handleSizeChange"

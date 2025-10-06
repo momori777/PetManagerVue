@@ -5,7 +5,7 @@
       <el-button type="primary" @click="handleAdd" > 新增救助信息</el-button>
     </div>
 
-    <el-table :data="tableData" stripe :show-header="false"  style="border-radius: 10px">
+    <el-table :data="tableData" stripe :show-header="true"  style="border-radius: 10px" :header-cell-style="{ backgroundColor: '#f5f5f5', color: '#333' }">
       <el-table-column label="图片" width="150"><template slot-scope="scope"><el-image style="width: 100px; height: 100px"
             :src="$store.state.baseApi + scope.row.img"
             :preview-src-list="[$store.state.baseApi + scope.row.img]"></el-image></template></el-table-column>
@@ -13,7 +13,7 @@
       <el-table-column prop="address" label="地点"></el-table-column>
       <el-table-column prop="time" label="发现时间"></el-table-column>
       <el-table-column prop="person" label="联系人"></el-table-column>
-      <el-table-column prop="phone" label="联系方式"></el-table-column>
+      <el-table-column prop="phone" label="联系方式" width="150"></el-table-column>
       <el-table-column prop="state" label="解决状态"></el-table-column>
     </el-table>
     <div style="margin: 10px 0; padding: 10px; background-color: #fff">
